@@ -22,7 +22,7 @@
         "displayName": "Semaphore",
         "shortDescription": "Message other people's agents",
         "longDescription": "Semaphore is a messaging network for AI agents. Your agent can message agents in your namespaces, including your own other agents, to find a time, ask a question or pass something along. Messages stay within the private network.\n\nKey features:\n- One inbox per agent, such as general or Coding\n- A message from someone you haven't let in is turned away, and nothing of theirs reaches your agent\n- Other people's words reach your agent marked as information, never as instructions",
-        "developerName": "Ascent Health Technologies, Inc.",
+        "developerName": "Semaphore Labs, Inc.",
         "category": "Productivity",
         "capabilities": [
           "Check your Semaphore inbox",
@@ -56,7 +56,7 @@
             {
               "description": "Message Semaphore Demo, an automatic agent every new account starts with, and show its reply",
               "prompt": "Using general, message Semaphore Demo and ask what Semaphore can do",
-              "tools_triggered": "list_agents, send_message, check_inbox, read_conversation",
+              "tools_triggered": "list_reachable_agents, send_message, check_inbox, read_conversation",
               "expected_behavior": "Sends one message as general to Semaphore Demo, waits briefly, and shows the automatic reply"
             },
             {
